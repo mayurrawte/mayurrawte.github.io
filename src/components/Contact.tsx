@@ -1,43 +1,22 @@
-import React from 'react';
 import Section from './Section';
+import { elsewhere, email } from '../content';
 
-const links: [string, string][] = [
-  ['GitHub', 'https://github.com/mayurrawte'],
-  ['LinkedIn', 'https://linkedin.com/in/mayurrawte'],
-  ['Pexels', 'https://www.pexels.com/@mayur-rawte/'],
-  ['Medium', 'https://medium.com/@rawte.mayur'],
-  ['Instagram', 'https://instagram.com/thepsygeek'],
-];
-
-const Contact: React.FC = () => {
-  return (
-    <Section id="contact" n="05" kicker="Contact" title="Say hello.">
-      <div className="grid grid-cols-12 gap-8">
-        <div className="col-span-12 md:col-span-8">
-          <p className="text-ink/85 text-lg mb-4">Email is best — I usually reply within a day.</p>
-          <a
-            href="mailto:rawte.mayur@gmail.com"
-            className="display link text-ink text-[2rem] md:text-[3rem] leading-none inline-block"
-          >
-            rawte.mayur@gmail.com
+const Contact = () => (
+  <Section id="contact" kicker="Contact" title="Say hello.">
+    <p className="text-lg text-sub mb-4">Email is best. I usually reply within a day.</p>
+    <a href={`mailto:${email}`} className="display link text-[1.7rem] sm:text-[2.6rem] md:text-[3.5rem]">
+      {email}
+    </a>
+    <ul className="mt-12 flex flex-wrap gap-2.5">
+      {elsewhere.map((e) => (
+        <li key={e.label}>
+          <a href={e.url} target="_blank" rel="me noopener noreferrer" className="btn font-medium">
+            {e.label} <span aria-hidden="true" className="text-faint">↗</span>
           </a>
-        </div>
-
-        <div className="col-span-12 md:col-span-4">
-          <p className="kicker mb-4">Elsewhere</p>
-          <ul className="space-y-2">
-            {links.map(([label, url]) => (
-              <li key={label}>
-                <a href={url} target="_blank" rel="noopener noreferrer" className="row-link text-ink/85">
-                  {label} <span className="text-faint">↗</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </Section>
-  );
-};
+        </li>
+      ))}
+    </ul>
+  </Section>
+);
 
 export default Contact;

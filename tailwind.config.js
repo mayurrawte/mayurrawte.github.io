@@ -1,23 +1,23 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
       fontFamily: {
-        display: ['"Bodoni Moda"', 'ui-serif', 'Georgia', 'serif'],
-        sans: ['"Hanken Grotesk"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['"Newsreader Variable"', 'ui-serif', 'Georgia', 'serif'],
+        sans: ['"Instrument Sans Variable"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       colors: {
-        paper: '#F4F2EC',
-        ink: '#1A1916',
-        muted: '#6F6B61',
-        faint: '#A8A296',
-        accent: '#27408B',
-        line: 'rgba(26, 25, 22, 0.14)',
-        rule: 'rgba(26, 25, 22, 0.85)',
+        panel: '#0c0e10',
+        ink: '#f4f5f6',
+        sub: '#a6adb2',
+        faint: '#8d979e',
+        accent: '#ffa229',
+        line: 'rgb(214 235 253 / 0.16)',
+        'line-strong': 'rgb(214 235 253 / 0.38)',
       },
       maxWidth: {
-        page: '1180px',
+        page: '1120px',
       },
     },
   },
