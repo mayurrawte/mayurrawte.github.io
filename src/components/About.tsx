@@ -1,4 +1,4 @@
-import { facts, profiles, quick, searouteDemo } from '../content';
+import { facts, profiles, quick, searouteDemo, searouteDownloads } from '../content';
 
 const About = () => (
   <section id="about" className="wrap py-8 md:py-14 scroll-mt-4">
@@ -8,7 +8,7 @@ const About = () => (
         <h2 className="heavy text-[clamp(2.5rem,5.3vw,4.9rem)]">
           I’m Mayur. I build things that <span className="accent text-sun">move freight.</span>
         </h2>
-        <p className="max-w-[44ch] text-[17px] leading-normal opacity-85">
+        <p className="max-w-[44ch] text-[17px] opacity-85">
           I lead engineering at Shipthis, where I have worked since 2017. The rest of this page is
           what I do when nobody is asking.
         </p>
@@ -18,7 +18,7 @@ const About = () => (
         <p className="label">Where I work</p>
         <div>
           <h3 className="heavy text-[clamp(2.4rem,4vw,3.6rem)]">Shipthis</h3>
-          <p className="mt-3 max-w-[42ch] text-[17px] leading-normal">
+          <p className="mt-3 max-w-[42ch] text-[17px]">
             AI-powered freight-forwarding software that covers quote to cash across air, ocean, land
             and rail. More than 100 freight forwarders run on it, and it has handled over a million
             shipments.
@@ -42,7 +42,7 @@ const About = () => (
         className="tile bg-black col-span-2 aspect-[1200/630] md:aspect-auto md:col-span-6 md:row-span-3"
       >
         <img
-          src="https://mayurrawte.is-a.dev/searoute-ts/og.png"
+          src="/searoute-demo.webp"
           alt="The searoute-ts demo: a globe with the route from Singapore to Rotterdam going round Africa because the Suez Canal is closed"
           loading="lazy"
           className="absolute inset-0 w-full h-full object-cover object-left"
@@ -53,19 +53,19 @@ const About = () => (
       <div className="tile bg-zest md:col-span-3 md:row-span-2">
         <p className="label opacity-70">npm / month</p>
         <div>
-          <p className="heavy text-[clamp(2.4rem,4.4vw,4.1rem)]">100k+</p>
+          <p className="heavy text-[clamp(2.4rem,4.4vw,4.1rem)]">{searouteDownloads}</p>
           <p className="mt-1 text-sm font-medium">downloads of searoute-ts</p>
         </div>
       </div>
 
       <div className="tile bg-mist md:col-span-3 md:row-span-2 bg-[radial-gradient(theme(colors.coal)_1.3px,transparent_1.4px)] bg-[length:15px_15px]">
         <p className="label opacity-70">Based in</p>
-        <span aria-hidden="true" className="absolute right-[26%] top-[34%] w-5 h-5 rounded-full bg-flame shadow-[0_0_0_8px_rgb(255_77_28/0.28),0_0_0_18px_rgb(255_77_28/0.14)]" />
+        <span aria-hidden="true" className="absolute right-[26%] top-[34%] w-5 h-5 rounded-full bg-flame shadow-[0_0_0_8px_theme(colors.flame/0.28),0_0_0_18px_theme(colors.flame/0.14)]" />
         <p className="heavy text-[clamp(1.5rem,2.3vw,1.9rem)]">Bengaluru,<br />India</p>
       </div>
 
       {quick.map((q) => (
-        <div key={q.text} className={`tile justify-center col-span-2 md:col-span-2 heavy text-[1.35rem] ${q.tone}`}>
+        <div key={q.text} className={`tile justify-center col-span-2 heavy text-[1.35rem] ${q.tone}`}>
           {q.text}
         </div>
       ))}

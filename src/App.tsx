@@ -6,6 +6,7 @@ import Photography from './components/Photography';
 import Writing from './components/Writing';
 import Contact from './components/Contact';
 
+// The build turns this into plain HTML and ships no script, so state and handlers do nothing.
 const App = () => (
   <div id="top">
     <Nav />

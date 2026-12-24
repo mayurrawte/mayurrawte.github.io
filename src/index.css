@@ -40,7 +40,7 @@
 
 @layer components {
   .wrap {
-    max-width: theme('maxWidth.page');
+    max-width: 1500px;
     margin-inline: auto;
     padding-inline: 16px;
   }

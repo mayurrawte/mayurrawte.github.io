@@ -1,39 +1,30 @@
 // Lists, numbers and links live here. Prose lives in its own section.
 
 export const profiles = {
-  github: 'https://github.com/mayurrawte',
-  linkedin: 'https://www.linkedin.com/in/mayurrawte',
-  npm: 'https://www.npmjs.com/~rawtemayur',
   medium: 'https://medium.com/@rawte.mayur',
   pexels: 'https://www.pexels.com/@mayur-rawte/',
-  instagram: 'https://instagram.com/thepsygeek',
   photoInstagram: 'https://instagram.com/rawhgir',
-  x: 'https://x.com/MayurRawte',
   shipthis: 'https://shipthis.co',
 };
 
 export const searouteDemo = 'https://mayurrawte.is-a.dev/searoute-ts/';
+export const searouteDownloads = '100k+';
 
 export const ticker = ['Freight software', 'Open source', 'Sea routes', 'Rail routes', 'Android apps', 'Photography', 'Psychology'];
 
+// Exactly three: on a wide screen they fill the row beside the searoute tile.
 export const quick = [
   { text: '37 packages on npm', tone: 'bg-white' },
   { text: '13M+ photo views', tone: 'bg-sun' },
   { text: 'At Shipthis since 2017', tone: 'bg-lilac' },
 ];
 
-interface Project {
-  name: string;
-  blurb: string;
-  chips: string[];
-  links: { label: string; url: string }[];
-}
-
-export const projects: Project[] = [
+// The first link of each project is also where its name points.
+export const projects = [
   {
     name: 'searoute-ts',
     blurb: 'The shortest sea route between any two points on Earth. Close a canal, set a ship’s draught, and get the distance, days at sea and CO₂.',
-    chips: ['100k+ downloads a month', 'TypeScript'],
+    chips: [`${searouteDownloads} downloads a month`, 'TypeScript'],
     links: [
       { label: 'Try the demo', url: searouteDemo },
       { label: 'GitHub', url: 'https://github.com/mayurrawte/searoute-ts' },
@@ -103,6 +94,7 @@ export const smaller = [
 ];
 
 // `cell` places the photo in the tile grid and `pos` says which part of it to keep in view.
+// The five photos and the summary tile fill two rows on a wide screen: 6+3+3, then 3+3+6.
 export const photos = [
   { id: 10979606, caption: 'A sun that has decided', place: 'Goa · 2022', w: 1100, h: 733, cell: 'col-span-2 aspect-[3/2] md:col-span-6 md:row-span-3', pos: 'object-center' },
   { id: 14237553, caption: 'Mahabodhi, in late light', place: 'Bodh Gaya · 2022', w: 600, h: 900, cell: 'aspect-[4/5] md:col-span-3 md:row-span-3', pos: 'object-bottom' },
@@ -157,11 +149,11 @@ export const facts = [
 export const email = 'rawte.mayur@gmail.com';
 
 export const elsewhere = [
-  { label: 'GitHub', url: profiles.github },
-  { label: 'LinkedIn', url: profiles.linkedin },
-  { label: 'npm', url: profiles.npm },
+  { label: 'GitHub', url: 'https://github.com/mayurrawte' },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/mayurrawte' },
+  { label: 'npm', url: 'https://www.npmjs.com/~rawtemayur' },
   { label: 'Medium', url: profiles.medium },
   { label: 'Pexels', url: profiles.pexels },
-  { label: 'Instagram', url: profiles.instagram },
-  { label: 'X', url: profiles.x },
+  { label: 'Instagram', url: 'https://instagram.com/thepsygeek' },
+  { label: 'X', url: 'https://x.com/MayurRawte' },
 ];

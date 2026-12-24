@@ -5,7 +5,7 @@ export default {
     extend: {
       fontFamily: {
         anton: ['Anton', 'Impact', 'sans-serif'],
-        grotesk: ['"Bricolage Grotesque Variable"', 'system-ui', 'sans-serif'],
+        grotesk: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
         serif: ['"Instrument Serif"', 'Georgia', 'serif'],
         sans: ['"Instrument Sans Variable"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono Variable"', 'ui-monospace', 'monospace'],
@@ -21,14 +21,11 @@ export default {
         lilac: '#cfc4ff',
         mist: '#bfe0ff',
       },
-      maxWidth: {
-        page: '1500px',
-      },
       keyframes: {
         marquee: { to: { transform: 'translateX(-50%)' } },
       },
       animation: {
-        marquee: 'marquee 28s linear infinite',
+        marquee: 'marquee 56s linear infinite',
       },
     },
   },
