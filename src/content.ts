@@ -14,37 +14,35 @@ export const profiles = {
 
 export const searouteDemo = 'https://mayurrawte.is-a.dev/searoute-ts/';
 
-export const stats = [
-  { value: '2017', label: 'At Shipthis since, from founding engineer to CTO' },
-  { value: '100k+', label: 'npm downloads a month for searoute-ts' },
-  { value: '37', label: 'Packages published on npm' },
-  { value: '13M+', label: 'Views of my photographs on Pexels' },
+export const ticker = ['Freight software', 'Open source', 'Sea routes', 'Rail routes', 'Android apps', 'Photography', 'Psychology'];
+
+export const quick = [
+  { text: '37 packages on npm', tone: 'bg-white' },
+  { text: '13M+ photo views', tone: 'bg-sun' },
+  { text: 'At Shipthis since 2017', tone: 'bg-lilac' },
 ];
 
-export interface Project {
+interface Project {
   name: string;
   blurb: string;
   chips: string[];
   links: { label: string; url: string }[];
 }
 
-export const featured: Project = {
-  name: 'searoute-ts',
-  blurb:
-    'The shortest sea route between any two points on Earth. Close a canal, set a ship’s draught, and get the distance, days at sea and CO₂.',
-  chips: ['100k+ downloads a month', 'TypeScript'],
-  links: [
-    { label: 'Try the demo', url: searouteDemo },
-    { label: 'GitHub', url: 'https://github.com/mayurrawte/searoute-ts' },
-    { label: 'npm', url: 'https://www.npmjs.com/package/searoute-ts' },
-  ],
-};
-
 export const projects: Project[] = [
   {
+    name: 'searoute-ts',
+    blurb: 'The shortest sea route between any two points on Earth. Close a canal, set a ship’s draught, and get the distance, days at sea and CO₂.',
+    chips: ['100k+ downloads a month', 'TypeScript'],
+    links: [
+      { label: 'Try the demo', url: searouteDemo },
+      { label: 'GitHub', url: 'https://github.com/mayurrawte/searoute-ts' },
+      { label: 'npm', url: 'https://www.npmjs.com/package/searoute-ts' },
+    ],
+  },
+  {
     name: 'Teamsly',
-    blurb:
-      'An open-source, keyboard-first client for Microsoft Teams, with AI summaries, voice rooms and an MCP server.',
+    blurb: 'An open-source, keyboard-first client for Microsoft Teams, with AI summaries, voice rooms and an MCP server.',
     chips: ['Graph API', 'Homebrew'],
     links: [
       { label: 'teamsly.app', url: 'https://teamsly.app' },
@@ -53,8 +51,7 @@ export const projects: Project[] = [
   },
   {
     name: 'Lit Pigeon',
-    blurb:
-      'A drag-and-drop email editor built with web components. It works with React, Vue, Angular and Svelte, and exports clean MJML and HTML.',
+    blurb: 'A drag-and-drop email editor built with web components. It works with React, Vue, Angular and Svelte, and exports clean MJML and HTML.',
     chips: ['Web components', 'MIT'],
     links: [
       { label: 'Website', url: 'https://lit-pigeon.wearesnx.studio/' },
@@ -63,8 +60,7 @@ export const projects: Project[] = [
   },
   {
     name: 'railroute-ts',
-    blurb:
-      'Shortest rail routes over the OpenStreetMap network, for Europe, India, North America and China. The sibling of searoute-ts.',
+    blurb: 'Shortest rail routes over the OpenStreetMap network, for Europe, India, North America and China. The sibling of searoute-ts.',
     chips: ['TypeScript', 'GeoJSON'],
     links: [
       { label: 'Try the demo', url: 'https://openfreightroutes.github.io/railroutes/' },
@@ -73,13 +69,27 @@ export const projects: Project[] = [
   },
   {
     name: 'mcp-elements',
-    blurb:
-      'UI components for apps that host MCP servers: OAuth consent, tool-call cards and scope inspectors, for React, Angular and Vue.',
+    blurb: 'UI components for apps that host MCP servers: OAuth consent, tool-call cards and scope inspectors, for React, Angular and Vue.',
     chips: ['MCP', 'Copy-paste source'],
     links: [
       { label: 'Website', url: 'https://mcp-elements.wearesnx.studio' },
       { label: 'GitHub', url: 'https://github.com/mcp-elements/ui' },
     ],
+  },
+  {
+    name: 'Fitdash',
+    blurb: 'A calm Health Connect dashboard for Android. Readiness, sleep and activity on one page.',
+    chips: ['Android', 'On Google Play'],
+    links: [
+      { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=app.fitdash' },
+      { label: 'About the app', url: 'https://mayurrawte.is-a.dev/fitdash/' },
+    ],
+  },
+  {
+    name: 'SchoolDesk',
+    blurb: 'Fees, attendance and exams for small private schools in India, with UPI payments and a parent app.',
+    chips: ['SaaS', 'SNX Studio'],
+    links: [{ label: 'schooldesk.wearesnx.studio', url: 'https://schooldesk.wearesnx.studio/' }],
   },
 ];
 
@@ -92,33 +102,13 @@ export const smaller = [
   { name: 'capacitor-scanner', blurb: 'A fast barcode and QR scanner for Capacitor apps, tuned for shipping labels.', url: 'https://github.com/snxstudio/capacitor-scanner' },
 ];
 
-export const fitdash: Project = {
-  name: 'Fitdash',
-  blurb:
-    'A calm Health Connect dashboard for Android. Readiness, sleep and activity on one page.',
-  chips: ['Android', 'On Google Play'],
-  links: [
-    { label: 'Google Play', url: 'https://play.google.com/store/apps/details?id=app.fitdash' },
-    { label: 'About the app', url: 'https://mayurrawte.is-a.dev/fitdash/' },
-  ],
-};
-
-export const schooldesk: Project = {
-  name: 'SchoolDesk',
-  blurb:
-    'Fees, attendance and exams for small private schools in India, with UPI payments and a parent app.',
-  chips: ['SaaS', 'SNX Studio'],
-  links: [{ label: 'schooldesk.wearesnx.studio', url: 'https://schooldesk.wearesnx.studio/' }],
-};
-
-// `cell` places the photo in the grid; `w` and `h` are its size there in CSS pixels.
-// `focusY` moves the crop down the picture (0 is the top, 1 the bottom).
-export const photos: { id: number; caption: string; place: string; cell: string; w: number; h: number; focusY?: number }[] = [
-  { id: 10979606, caption: 'A sun that has decided', place: 'Goa · 2022', cell: 'col-span-2', w: 540, h: 360 },
-  { id: 14237553, caption: 'Mahabodhi, in late light', place: 'Bodh Gaya · 2022', cell: 'md:row-span-2', w: 270, h: 600 },
-  { id: 11230739, caption: 'A red singleton', place: 'Pune · 2022', cell: 'md:row-span-2', w: 270, h: 600 },
-  { id: 9456594, caption: 'Statue, breathing', place: 'Hyderabad · 2021', cell: '', w: 270, h: 270, focusY: 0.72 },
-  { id: 9305430, caption: 'Moon, mid-blink', place: 'Bengaluru · 2021', cell: '', w: 270, h: 270 },
+// `cell` places the photo in the tile grid and `pos` says which part of it to keep in view.
+export const photos = [
+  { id: 10979606, caption: 'A sun that has decided', place: 'Goa · 2022', w: 1100, h: 733, cell: 'col-span-2 aspect-[3/2] md:col-span-6 md:row-span-3', pos: 'object-center' },
+  { id: 14237553, caption: 'Mahabodhi, in late light', place: 'Bodh Gaya · 2022', w: 600, h: 900, cell: 'aspect-[4/5] md:col-span-3 md:row-span-3', pos: 'object-bottom' },
+  { id: 11230739, caption: 'A red singleton', place: 'Pune · 2022', w: 600, h: 900, cell: 'aspect-[4/5] md:col-span-3 md:row-span-3', pos: 'object-bottom' },
+  { id: 9456594, caption: 'Statue, breathing', place: 'Hyderabad · 2021', w: 600, h: 900, cell: 'aspect-[4/5] md:col-span-3 md:row-span-2', pos: 'object-[50%_78%]' },
+  { id: 9305430, caption: 'Moon, mid-blink', place: 'Bengaluru · 2021', w: 600, h: 900, cell: 'aspect-[4/5] md:col-span-3 md:row-span-2', pos: 'object-center' },
 ];
 
 export const photoSummary = '102 photographs, viewed more than 13 million times.';

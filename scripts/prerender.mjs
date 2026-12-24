@@ -7,7 +7,7 @@ import App from '../dist-ssr/App.js';
 
 const assets = readdirSync('dist/assets');
 const preloads = assets
-  .filter((f) => /^(instrument-sans-latin-wght-normal|newsreader-latin-opsz-normal).*\.woff2$/.test(f))
+  .filter((f) => /^(instrument-sans-latin-wght-normal|anton-latin-400-normal).*\.woff2$/.test(f))
   .map((f) => `<link rel="preload" href="/assets/${f}" as="font" type="font/woff2" crossorigin />`);
 
 const script = /\s*<script type="module"[^>]*><\/script>/;
