@@ -3,12 +3,9 @@
 @tailwind utilities;
 
 @layer base {
-  :root {
-    color-scheme: light;
-  }
-
   html {
-    background-color: #F4F2EC;
+    color-scheme: dark;
+    background-color: theme('colors.night');
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -16,68 +13,137 @@
   }
 
   body {
-    background-color: #F4F2EC;
-    color: #1A1916;
-    font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
+    color: theme('colors.bone');
   }
 
   ::selection {
-    background-color: #1A1916;
-    color: #F4F2EC;
+    background-color: theme('colors.zest');
+    color: theme('colors.night');
   }
 
-  a {
-    text-decoration: none;
-    color: inherit;
+  :focus-visible {
+    outline: 3px solid theme('colors.flame');
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    * {
+      transition: none !important;
+      animation: none !important;
+    }
   }
 }
 
 @layer components {
-  /* High-contrast display serif — headlines, name, pull-quotes */
-  .display {
-    font-family: 'Bodoni Moda', ui-serif, Georgia, serif;
-    font-weight: 600;
-    line-height: 0.98;
-    letter-spacing: -0.005em;
+  .wrap {
+    max-width: 1500px;
+    margin-inline: auto;
+    padding-inline: 16px;
+  }
+  @media (min-width: 768px) {
+    .wrap {
+      padding-inline: 40px;
+    }
   }
 
-  /* Small grotesk meta — kickers, indices, captions */
-  .kicker {
-    font-family: 'Hanken Grotesk', ui-sans-serif, system-ui, sans-serif;
-    font-size: 12px;
-    letter-spacing: 0.16em;
+  .anton {
+    font-family: theme('fontFamily.anton');
+    font-weight: 400;
     text-transform: uppercase;
-    font-weight: 500;
-    color: #6F6B61;
   }
 
-  /* Inline text link */
-  .link {
-    color: inherit;
+  /* Letters drawn as an outline only */
+  .hollow {
+    color: transparent;
+    -webkit-text-stroke: 2px theme('colors.bone');
+  }
+
+  .label {
+    font-family: theme('fontFamily.mono');
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .heavy {
+    font-family: theme('fontFamily.grotesk');
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 0.96;
+  }
+
+  .accent {
+    font-family: theme('fontFamily.serif');
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  .bento {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(84px, auto);
+    gap: 12px;
+  }
+  @media (min-width: 768px) {
+    .bento {
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      grid-auto-rows: minmax(118px, auto);
+      gap: 14px;
+    }
+  }
+
+  .tile {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    border-radius: 28px;
+    padding: 22px;
+    transition: transform 200ms ease;
+  }
+  a.tile:hover {
+    transform: translateY(-4px) rotate(-0.4deg);
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 999px;
+    padding: 7px 13px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .sticker {
+    position: absolute;
+    z-index: 2;
+    border-radius: 8px;
+    padding: 0.6em 0.9em;
+    font-family: theme('fontFamily.mono');
+    font-size: clamp(9.5px, 1.1vw, 15px);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: theme('colors.night');
+  }
+
+  .ulink {
     text-decoration: underline;
-    text-decoration-color: rgba(26, 25, 22, 0.28);
+    text-decoration-thickness: 1px;
     text-underline-offset: 3px;
-    transition: color 160ms ease, text-decoration-color 160ms ease;
   }
-  .link:hover {
-    color: #27408B;
-    text-decoration-color: #27408B;
-  }
-
-  /* Row link — accent on hover, no underline */
-  .row-link {
-    transition: color 160ms ease;
-  }
-  .row-link:hover {
-    color: #27408B;
-  }
-
-  /* Big editorial section number */
-  .folio {
-    font-family: 'Bodoni Moda', ui-serif, Georgia, serif;
-    font-weight: 500;
-    color: #A8A296;
+  .ulink:hover {
+    text-decoration-thickness: 2px;
   }
 }

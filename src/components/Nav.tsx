@@ -1,42 +1,22 @@
-import React from 'react';
-
 const items = [
-  { name: 'About', id: 'about' },
-  { name: 'Work', id: 'work' },
-  { name: 'Photography', id: 'photography' },
-  { name: 'Writing', id: 'writing' },
-  { name: 'Contact', id: 'contact' },
+  { name: 'About', href: '#about' },
+  { name: 'Built', href: '#built' },
+  { name: 'Photographs', href: '#photographs' },
+  { name: 'Writing', href: '#writing' },
 ];
 
-const Nav: React.FC = () => {
-  const go = (e: React.MouseEvent, id: string) => {
-    e.preventDefault();
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
-  };
-
-  return (
-    <header className="sticky top-0 z-40 bg-paper/90 backdrop-blur-sm border-b border-line">
-      <nav className="max-w-page mx-auto px-6 md:px-10 h-14 flex items-center justify-between">
-        <a
-          href="#top"
-          onClick={(e) => {
-            e.preventDefault();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }}
-          className="display text-ink text-lg tracking-tight"
-        >
-          Mayur Rawte
+const Nav = () => (
+  <header className="wrap relative z-10 pt-5 flex items-center justify-between text-sm font-medium">
+    <a href="#top" className="pill bg-zest text-night" aria-label="Mayur Rawte, top of the page">MR</a>
+    <nav aria-label="Main" className="hidden md:flex gap-7 text-bone/75">
+      {items.map((i) => (
+        <a key={i.href} href={i.href} className="hover:text-zest transition-colors">
+          {i.name}
         </a>
-        <div className="hidden md:flex items-center gap-7 kicker">
-          {items.map((it) => (
-            <a key={it.id} href={`#${it.id}`} onClick={(e) => go(e, it.id)} className="row-link">
-              {it.name}
-            </a>
-          ))}
-        </div>
-      </nav>
-    </header>
-  );
-};
+      ))}
+    </nav>
+    <a href="#contact" className="pill bg-zest text-night">Say hello <span aria-hidden="true">↗</span></a>
+  </header>
+);
 
 export default Nav;

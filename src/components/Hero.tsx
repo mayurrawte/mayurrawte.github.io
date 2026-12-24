@@ -1,74 +1,48 @@
-import React from 'react';
+import { searouteDownloads, ticker } from '../content';
 
-const identities = [
-  { n: '01', label: 'Engineer' },
-  { n: '02', label: 'Photographer' },
-  { n: '03', label: 'Writer' },
-];
-
-const Hero: React.FC = () => {
-  return (
-    <section className="max-w-page mx-auto px-6 md:px-10 pt-12 md:pt-16 pb-14 md:pb-20">
-      {/* Masthead */}
-      <div className="grid grid-cols-12 gap-6 items-end">
-        <div className="col-span-12 lg:col-span-8">
-          <p className="kicker mb-5">Personal site · Bengaluru · Est. 2017</p>
-          <h1 className="display text-ink text-[clamp(3.25rem,12vw,9rem)] leading-[0.84]">
-            <span className="block">Mayur</span>
-            <span className="block italic">Rawte</span>
-          </h1>
+const Hero = () => (
+  <section className="overflow-hidden">
+    <div className="wrap">
+      <div className="relative mt-4 md:mt-2">
+        <h1 className="anton text-center whitespace-nowrap text-[34vw] md:text-[min(26vw,390px)] leading-[0.8] tracking-[-0.012em]">
+          <span className="block">Mayur</span>{' '}
+          <span className="block hollow">Rawte</span>
+        </h1>
+        <div className="absolute left-1/2 top-1/2 w-[30vw] md:w-[min(23vw,330px)] aspect-[3/4] -translate-x-1/2 -translate-y-1/2 -rotate-[5deg] rounded-full overflow-hidden border-[3px] md:border-[5px] border-night shadow-[0_0_0_3px_theme(colors.zest)]">
+          <img
+            src="/mayur-portrait.webp"
+            alt="Mayur Rawte standing in front of a hedge wall"
+            width={368}
+            height={460}
+            className="w-full h-full object-cover object-[50%_25%] grayscale contrast-125"
+          />
         </div>
-
-        <ol className="col-span-12 lg:col-span-4 flex lg:flex-col gap-x-8 gap-y-3 lg:items-end lg:text-right">
-          {identities.map((i) => (
-            <li key={i.n} className="flex items-baseline gap-2.5">
-              <span className="folio text-base">{i.n}</span>
-              <span className="display text-ink text-xl md:text-2xl">{i.label}</span>
-            </li>
-          ))}
-        </ol>
+        <span className="sticker bg-zest left-[57%] top-[15%] rotate-[7deg]">CTO @ Shipthis</span>
+        <span className="sticker bg-flame left-[4%] md:left-[22%] top-[58%] -rotate-[8deg]">{searouteDownloads} npm downloads / month</span>
+        <span className="sticker bg-bone right-0 md:right-[6%] top-[45%] rotate-[4deg]">Bengaluru</span>
       </div>
-
-      {/* Heavy rule */}
-      <div className="border-t-2 border-rule mt-10 md:mt-14 mb-10 md:mb-12" />
-
-      {/* Statement + featured photograph */}
-      <div className="grid grid-cols-12 gap-8 md:gap-10 items-start">
-        <div className="col-span-12 lg:col-span-7">
-          <p className="display text-ink text-[2rem] md:text-[2.9rem] leading-[1.04] mb-7">
-            I build software that tries to{' '}
-            <span className="italic">disappear.</span>
-          </p>
-          <p className="text-ink/85 text-lg leading-relaxed max-w-[34rem]">
-            I'm Mayur — Chief Technology Officer at{' '}
-            <a href="https://shipthis.co" target="_blank" rel="noopener noreferrer" className="link">
-              Shipthis
-            </a>
-            , where we make AI-powered freight-forwarding software. In the quieter hours I
-            photograph and write.
-          </p>
-          <div className="mt-7 flex flex-wrap gap-x-6 gap-y-2 kicker">
-            <a href="mailto:rawte.mayur@gmail.com" className="row-link normal-case tracking-normal text-[15px] text-ink">rawte.mayur@gmail.com</a>
-            <a href="https://github.com/mayurrawte" target="_blank" rel="noopener noreferrer" className="row-link">GitHub</a>
-            <a href="https://in.linkedin.com/in/mayurrawte" target="_blank" rel="noopener noreferrer" className="row-link">LinkedIn</a>
-          </div>
-        </div>
-
-        <figure className="col-span-12 lg:col-span-5">
-          <div className="overflow-hidden bg-black/5">
-            <img
-              src="https://images.pexels.com/photos/10979606/pexels-photo-10979606.jpeg?auto=compress&cs=tinysrgb&w=1200&h=1400&fit=crop"
-              alt="A sun that has decided — Goa, on the Arabian Sea"
-              className="w-full h-full object-cover aspect-[4/5]"
-            />
-          </div>
-          <figcaption className="kicker mt-3 normal-case tracking-normal text-faint">
-            A sun that has decided · Goa, Arabian Sea · 2022
-          </figcaption>
-        </figure>
+      <div className="grid md:grid-cols-2 gap-x-10 gap-y-4 mt-7 md:mt-6 pb-8 text-lg md:text-xl leading-snug">
+        <p className="max-w-[24ch]">
+          I build <span className="accent text-[1.25em] text-zest">freight software</span> for a living and
+          open-source libraries for fun.
+        </p>
+        <p className="max-w-[32ch] md:justify-self-end md:text-right text-bone/85">
+          Founding engineer at Shipthis in 2017. CTO since 2021. Photographer when the laptop is shut.
+        </p>
       </div>
-    </section>
-  );
-};
+    </div>
+    <div className="-rotate-[1.2deg] scale-[1.03] bg-zest text-night overflow-hidden whitespace-nowrap py-2.5 mb-6 anton text-[22px] md:text-[30px] tracking-[0.03em]">
+      <div className="inline-block animate-marquee hover:[animation-play-state:paused]">
+        {[0, 1, 2, 3].map((copy) => (
+          <span key={copy} aria-hidden={copy > 0}>
+            {ticker.map((t) => (
+              <span key={t}>{t} ✳ </span>
+            ))}
+          </span>
+        ))}
+      </div>
+    </div>
+  </section>
+);
 
 export default Hero;

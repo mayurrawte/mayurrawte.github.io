@@ -1,43 +1,23 @@
-import React from 'react';
-import Section from './Section';
+import { elsewhere, email } from '../content';
 
-const links: [string, string][] = [
-  ['GitHub', 'https://github.com/mayurrawte'],
-  ['LinkedIn', 'https://linkedin.com/in/mayurrawte'],
-  ['Pexels', 'https://www.pexels.com/@mayur-rawte/'],
-  ['Medium', 'https://medium.com/@rawte.mayur'],
-  ['Instagram', 'https://instagram.com/thepsygeek'],
-];
-
-const Contact: React.FC = () => {
-  return (
-    <Section id="contact" n="05" kicker="Contact" title="Say hello.">
-      <div className="grid grid-cols-12 gap-8">
-        <div className="col-span-12 md:col-span-8">
-          <p className="text-ink/85 text-lg mb-4">Email is best — I usually reply within a day.</p>
-          <a
-            href="mailto:rawte.mayur@gmail.com"
-            className="display link text-ink text-[2rem] md:text-[3rem] leading-none inline-block"
-          >
-            rawte.mayur@gmail.com
+const Contact = () => (
+  <section id="contact" className="wrap pt-16 md:pt-24 pb-10 text-center overflow-hidden">
+    <h2 className="anton whitespace-nowrap text-[min(21vw,320px)] leading-[0.82]">
+      Say <span className="hollow">hello</span>
+    </h2>
+    <a href={`mailto:${email}`} className="accent ulink inline-block mt-8 text-zest text-[clamp(1.5rem,4.6vw,3.4rem)] break-all">
+      {email}
+    </a>
+    <ul className="mt-9 flex flex-wrap justify-center gap-2.5">
+      {elsewhere.map((e) => (
+        <li key={e.label}>
+          <a href={e.url} target="_blank" rel="me noopener noreferrer" className="pill border border-bone/40 hover:bg-zest hover:text-night hover:border-zest transition-colors">
+            {e.label} <span aria-hidden="true">↗</span>
           </a>
-        </div>
-
-        <div className="col-span-12 md:col-span-4">
-          <p className="kicker mb-4">Elsewhere</p>
-          <ul className="space-y-2">
-            {links.map(([label, url]) => (
-              <li key={label}>
-                <a href={url} target="_blank" rel="noopener noreferrer" className="row-link text-ink/85">
-                  {label} <span className="text-faint">↗</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </Section>
-  );
-};
+        </li>
+      ))}
+    </ul>
+  </section>
+);
 
 export default Contact;

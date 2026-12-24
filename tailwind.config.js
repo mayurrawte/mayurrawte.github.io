@@ -1,23 +1,31 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
       fontFamily: {
-        display: ['"Bodoni Moda"', 'ui-serif', 'Georgia', 'serif'],
-        sans: ['"Hanken Grotesk"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        anton: ['Anton', 'Impact', 'sans-serif'],
+        grotesk: ['"Bricolage Grotesque"', 'system-ui', 'sans-serif'],
+        serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+        sans: ['"Instrument Sans Variable"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono Variable"', 'ui-monospace', 'monospace'],
       },
       colors: {
-        paper: '#F4F2EC',
-        ink: '#1A1916',
-        muted: '#6F6B61',
-        faint: '#A8A296',
-        accent: '#27408B',
-        line: 'rgba(26, 25, 22, 0.14)',
-        rule: 'rgba(26, 25, 22, 0.85)',
+        night: '#0a0a0a',
+        bone: '#f2f2ee',
+        paper: '#f1ede4',
+        coal: '#141414',
+        zest: '#c9ff3b',
+        flame: '#ff4d1c',
+        sun: '#ffb21f',
+        lilac: '#cfc4ff',
+        mist: '#bfe0ff',
       },
-      maxWidth: {
-        page: '1180px',
+      keyframes: {
+        marquee: { to: { transform: 'translateX(-50%)' } },
+      },
+      animation: {
+        marquee: 'marquee 56s linear infinite',
       },
     },
   },
