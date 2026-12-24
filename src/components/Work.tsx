@@ -3,7 +3,7 @@ import Section from './Section';
 import { profiles } from '../content';
 
 const Work = () => (
-  <Section id="work" kicker="Work" title="One product, since 2017.">
+  <Section id="work" kicker="Work" title="Where I work.">
     <div className="card grid md:grid-cols-5 gap-8 md:gap-12 p-6 md:p-10">
       <div className="md:col-span-3">
         <h3 className="text-2xl font-semibold tracking-tight">Shipthis</h3>

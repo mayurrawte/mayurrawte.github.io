@@ -1,11 +1,11 @@
 
 const items = [
+  { name: 'About', href: '#about' },
   { name: 'Work', href: '#work' },
   { name: 'Open source', href: '#open-source' },
   { name: 'Apps', href: '#apps' },
   { name: 'Photography', href: '#photography' },
   { name: 'Writing', href: '#writing' },
-  { name: 'About', href: '#about' },
 ];
 
 const Nav = () => (

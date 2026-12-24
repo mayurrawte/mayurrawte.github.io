@@ -2,7 +2,7 @@ import Section from './Section';
 import { facts } from '../content';
 
 const About = () => (
-  <Section id="about" kicker="About" title="Build, look, write.">
+  <Section id="about" kicker="About me" title="A bit about me.">
     <div className="grid md:grid-cols-12 gap-10 md:gap-12">
       <div className="md:col-span-7 space-y-5 text-lg text-sub leading-relaxed">
         <p>

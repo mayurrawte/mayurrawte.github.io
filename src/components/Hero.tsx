@@ -1,4 +1,4 @@
-import { profiles, stats } from '../content';
+import { email, profiles, stats } from '../content';
 
 const Hero = () => (
   <section className="relative overflow-hidden">
@@ -6,33 +6,44 @@ const Hero = () => (
       aria-hidden="true"
       className="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(60%_60%_at_50%_0%,rgb(255_162_41/0.13),transparent)]"
     />
-    <div className="relative max-w-page mx-auto px-5 md:px-8 pt-20 md:pt-28 pb-14 md:pb-20">
-      <p className="chip py-1 px-3 text-[13.5px] gap-2">
-        <span className="w-1.5 h-1.5 rounded-full bg-accent" />
-        CTO at Shipthis · Bengaluru
-      </p>
-      <h1 className="display fade mt-6 text-[clamp(2.75rem,8.4vw,6rem)]">
-        Software for freight.
-        <br />
-        Tools for developers.
-      </h1>
-      <p className="mt-7 max-w-[38rem] text-lg md:text-xl text-sub leading-relaxed">
-        I’m Mayur Rawte. I joined{' '}
-        <a href={profiles.shipthis} target="_blank" rel="noopener noreferrer" className="link">Shipthis</a>{' '}
-        as its founding engineer in 2017 and lead its engineering as CTO. Outside work I maintain
-        open-source libraries, build small apps and take photographs.
-      </p>
-      <div className="mt-8 flex flex-wrap gap-3">
-        <a href="#open-source" className="btn btn-solid">See what I’ve built</a>
-        <a href={profiles.github} target="_blank" rel="noopener noreferrer" className="btn">GitHub <span aria-hidden="true">↗</span></a>
-        <a href={profiles.linkedin} target="_blank" rel="noopener noreferrer" className="btn">LinkedIn <span aria-hidden="true">↗</span></a>
+    <div className="relative max-w-page mx-auto px-5 md:px-8 pt-12 md:pt-24 pb-14 md:pb-20">
+      <div className="grid md:grid-cols-12 gap-8 md:gap-12 items-center">
+        <div className="md:col-span-7">
+          <p className="text-lg md:text-xl text-sub">Hi, I’m</p>
+          <h1 className="display fade mt-1 text-[clamp(3.5rem,10.5vw,7rem)]">Mayur Rawte</h1>
+          <p className="display mt-5 text-[1.5rem] md:text-[2rem] leading-tight">
+            Engineer, open-source maintainer and photographer.
+          </p>
+          <p className="mt-5 max-w-[34rem] text-lg text-sub leading-relaxed">
+            I lead engineering at{' '}
+            <a href={profiles.shipthis} target="_blank" rel="noopener noreferrer" className="link">Shipthis</a>,
+            where I have worked since 2017. In my own time I write libraries that work out how ships
+            and trains get from one place to another, build small apps and take photographs.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 font-medium">
+            <a href={`mailto:${email}`} className="btn btn-solid">Email me</a>
+            <a href={profiles.github} target="_blank" rel="noopener noreferrer" className="link">GitHub <span aria-hidden="true">↗</span></a>
+            <a href={profiles.linkedin} target="_blank" rel="noopener noreferrer" className="link">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href={profiles.x} target="_blank" rel="noopener noreferrer" className="link">X <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <figure className="order-first md:order-none md:col-span-5 w-40 md:w-full md:max-w-[330px] md:justify-self-end md:rotate-2">
+          <img
+            src="/mayur-portrait.webp"
+            alt="Mayur Rawte standing in front of a hedge wall"
+            width={368}
+            height={460}
+            className="w-full h-auto rounded-3xl border border-line-strong"
+          />
+          <figcaption className="mt-3 text-sm text-faint hidden md:block">CTO at Shipthis · Bengaluru, India</figcaption>
+        </figure>
       </div>
 
-      <dl className="mt-16 md:mt-24 grid grid-cols-2 md:grid-cols-4 gap-x-6 border-t border-line">
+      <dl className="mt-14 md:mt-20 grid grid-cols-2 md:grid-cols-4 gap-x-6 border-t border-line">
         {stats.map((s) => (
           <div key={s.value} className="flex flex-col-reverse justify-end py-6 border-b border-line md:border-b-0">
             <dt className="mt-1.5 text-sm text-sub leading-snug max-w-[15rem]">{s.label}</dt>
-            <dd className="display text-[2.5rem] md:text-[3.25rem]">{s.value}</dd>
+            <dd className="display text-[2.25rem] md:text-[2.75rem]">{s.value}</dd>
           </div>
         ))}
       </dl>

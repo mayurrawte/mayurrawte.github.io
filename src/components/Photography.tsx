@@ -2,7 +2,7 @@ import Section from './Section';
 import { photoSummary, photos, profiles } from '../content';
 
 const Photography = () => (
-  <Section id="photography" kicker="Photography" title="Things that stood still.">
+  <Section id="photography" kicker="Photography" title="Photographs I’ve taken.">
     <div className="grid grid-cols-2 md:grid-cols-4 md:auto-rows-[310px] gap-x-3 gap-y-5 md:gap-x-4">
       {photos.map((p) => {
         // Twice the size it is shown at, which is sharp on a phone or a retina screen.

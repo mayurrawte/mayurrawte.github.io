@@ -13,12 +13,12 @@ const App = () => (
     <Nav />
     <main>
       <Hero />
+      <About />
       <Work />
       <OpenSource />
       <Apps />
       <Photography />
       <Writing />
-      <About />
       <Contact />
     </main>
     <footer className="border-t border-line">

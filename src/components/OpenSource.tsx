@@ -3,7 +3,7 @@ import ProjectCard from './ProjectCard';
 import { featured, projects, searouteDemo, smaller } from '../content';
 
 const OpenSource = () => (
-  <Section id="open-source" kicker="Open source" title="Libraries people install.">
+  <Section id="open-source" kicker="Open source" title="Things I’ve built.">
     <ProjectCard p={featured} className="lg:flex-row">
       <a href={searouteDemo} target="_blank" rel="noopener noreferrer" className="block lg:w-[58%] shrink-0 border-b lg:border-b-0 lg:border-r border-line">
         <img

@@ -2,7 +2,7 @@ import Section from './Section';
 import { articles, profiles } from '../content';
 
 const Writing = () => (
-  <Section id="writing" kicker="Writing" title="Between deploys, I write.">
+  <Section id="writing" kicker="Writing" title="Things I’ve written.">
     <ul>
       {articles.map((a) => (
         <li key={a.url} className="border-t border-line">

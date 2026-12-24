@@ -3,7 +3,7 @@ import ProjectCard from './ProjectCard';
 import { fitdash, schooldesk } from '../content';
 
 const Apps = () => (
-  <Section id="apps" kicker="Apps" title="Small products, shipped.">
+  <Section id="apps" kicker="Side projects" title="Apps I make on the side.">
     <div className="grid md:grid-cols-2 gap-4 md:gap-5">
       <ProjectCard p={fitdash} className="md:flex-row-reverse">
         <div className="md:w-[42%] shrink-0 bg-black border-b md:border-b-0 md:border-l border-line px-12 pt-8 md:px-7 md:pt-7 max-h-[280px] md:max-h-[340px] overflow-hidden">

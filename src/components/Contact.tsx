@@ -2,7 +2,7 @@ import Section from './Section';
 import { elsewhere, email } from '../content';
 
 const Contact = () => (
-  <Section id="contact" kicker="Contact" title="Say hello.">
+  <Section id="contact" kicker="Contact" title="Get in touch.">
     <p className="text-lg text-sub mb-4">Email is best. I usually reply within a day.</p>
     <a href={`mailto:${email}`} className="display link text-[1.7rem] sm:text-[2.6rem] md:text-[3.5rem]">
       {email}
