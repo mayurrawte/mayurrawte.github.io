@@ -8,7 +8,8 @@ export const profiles = {
 };
 
 export const searouteDemo = 'https://mayurrawte.is-a.dev/searoute-ts/';
-export const searouteDownloads = '100k+';
+export const npmDownloads = '100k+';
+export const searouteDownloads = '95k+';
 
 export const ticker = ['Freight software', 'Open source', 'Sea routes', 'Rail routes', 'Android apps', 'Photography', 'Psychology'];
 
@@ -77,10 +78,10 @@ export const projects = [
     ],
   },
   {
-    name: 'SchoolDesk',
+    name: 'SchoolKitab',
     blurb: 'Fees, attendance and exams for small private schools in India, with UPI payments and a parent app.',
     chips: ['SaaS', 'SNX Studio'],
-    links: [{ label: 'schooldesk.wearesnx.studio', url: 'https://schooldesk.wearesnx.studio/' }],
+    links: [{ label: 'schoolkitab.wearesnx.studio', url: 'https://schoolkitab.wearesnx.studio/' }],
   },
 ];
 
@@ -142,7 +143,7 @@ export const facts = [
   { label: 'Role', value: 'CTO at Shipthis, founding engineer since 2017' },
   { label: 'Based', value: 'Bengaluru, India' },
   { label: 'Studied', value: 'B.E. Information Technology · M.A. Psychology (IGNOU)' },
-  { label: 'Recognised', value: 'Best IoT Solution, Ministry of Power & Coal · Smart India Hackathon finalist' },
+  { label: 'Recognised', value: 'Smart India Hackathon finalist · Mentor of the ELIOT team, second runner-up at Kurnool, Smart India Hackathon 2018' },
   { label: 'Published', value: 'IJCA Vol 171 No 2, “Smart Prepaid Energy Meter based on Internet of Things”, 2017' },
 ];
 
