@@ -1,4 +1,4 @@
-import { searouteDownloads, ticker } from '../content';
+import { npmDownloads, ticker } from '../content';
 
 const Hero = () => (
   <section className="overflow-hidden">
@@ -18,7 +18,7 @@ const Hero = () => (
           />
         </div>
         <span className="sticker bg-zest left-[57%] top-[15%] rotate-[7deg]">CTO @ Shipthis</span>
-        <span className="sticker bg-flame left-[4%] md:left-[22%] top-[58%] -rotate-[8deg]">{searouteDownloads} npm downloads / month</span>
+        <span className="sticker bg-flame left-[4%] md:left-[22%] top-[58%] -rotate-[8deg]">{npmDownloads} npm downloads / month</span>
         <span className="sticker bg-bone right-0 md:right-[6%] top-[45%] rotate-[4deg]">Bengaluru</span>
       </div>
       <div className="grid md:grid-cols-2 gap-x-10 gap-y-4 mt-7 md:mt-6 pb-8 text-lg md:text-xl leading-snug">

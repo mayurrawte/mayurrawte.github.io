@@ -1,4 +1,4 @@
-import { facts, profiles, quick, searouteDemo, searouteDownloads } from '../content';
+import { facts, npmDownloads, profiles, quick, searouteDemo } from '../content';
 
 const About = () => (
   <section id="about" className="wrap py-8 md:py-14 scroll-mt-4">
@@ -53,8 +53,8 @@ const About = () => (
       <div className="tile bg-zest md:col-span-3 md:row-span-2">
         <p className="label opacity-70">npm / month</p>
         <div>
-          <p className="heavy text-[clamp(2.4rem,4.4vw,4.1rem)]">{searouteDownloads}</p>
-          <p className="mt-1 text-sm font-medium">downloads of searoute-ts</p>
+          <p className="heavy text-[clamp(2.4rem,4.4vw,4.1rem)]">{npmDownloads}</p>
+          <p className="mt-1 text-sm font-medium">downloads of my packages</p>
         </div>
       </div>
 
@@ -75,11 +75,11 @@ const About = () => (
         <div className="space-y-4 max-w-[62ch] text-[17px] leading-relaxed">
           <p>
             I started in hardware. My college project, ELIOT, was a prepaid electricity meter that
-            talked over MQTT. India’s Ministry of Power &amp; Coal recognised it, and the paper was
-            published in 2017.
+            talked over MQTT. The paper was published in 2017, and a team of juniors I mentored took
+            it to second runner-up at the Kurnool finale of Smart India Hackathon 2018.
           </p>
           <p>
-            That year I joined Shipthis as its founding engineer. I have worked on every part of the
+            In 2017 I joined Shipthis as its founding engineer. I have worked on every part of the
             product since, and I have led its engineering as CTO since 2021.
           </p>
           <p>
